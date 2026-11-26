@@ -33,7 +33,7 @@ or it's possible to manually add repo file.
 ### Source code
 For stable version use GitHub releases. For newest git, use
 ```
-$ git clone git://github.com/corosync/spausedd.git
+$ git clone https://github.com/corosync/spausedd.git
 $ cd spausedd
 $ make
 ```
